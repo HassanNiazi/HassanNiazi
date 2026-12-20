@@ -46,7 +46,7 @@
 
 ### Side Projects & Open Source
 
-- **[Quotrium](https://quotrium.com/)** ![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) — AI-assisted scope-of-work drafting and line-by-line contractor quote leveling tool with mobile quoting and automated compliance/cost scoring.
+- **[Quotrium](https://quotrium.com/)** ![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Claude API](https://img.shields.io/badge/Claude%20API-191919?style=flat-square&logo=anthropic&logoColor=white) ![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) — AI-assisted scope-of-work drafting and line-by-line contractor quote leveling tool with mobile quoting and automated compliance/cost scoring.
 - **[MacScannerX](https://github.com/HassanNiazi/MacScannerX)** ![SwiftUI](https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white) — Free, open-source VueScan alternative for macOS supporting USB, AirScan/eSCL, and Image Capture scanners.
 
 ### Credentials
