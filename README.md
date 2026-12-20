@@ -13,7 +13,7 @@
 
 ---
 
-Hands-on engineering leader specializing in **AI-enhanced search & discovery**, **micro-frontend architectures**, and **cloud-native systems** at global scale. Currently engineering core platform experiences at **Upwork** for millions of users.
+> Hands-on engineering leader specializing in **AI-enhanced search & discovery**, **micro-frontend architectures**, and **cloud-native systems** at global scale. Currently engineering core platform experiences at **Upwork** for millions of users.
 
 ---
 
