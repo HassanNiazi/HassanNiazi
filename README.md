@@ -2,10 +2,9 @@
 
 # Hassan Niazi
 
-**Senior Software Engineer, System Architect & Co-Founder · 10+ Years Building AI, Cloud & Web Platforms**
+**Senior Software Engineer & System Architect · 10+ Years Building AI, Cloud & Web Platforms**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-hasn.ai-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://hasn.ai)
-[![Quotrium](https://img.shields.io/badge/Co--Founder-Quotrium-F59E0B?style=for-the-badge)](https://quotrium.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mhniazi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mhniazi/)
 [![X](https://img.shields.io/badge/X-@0xmhassan-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/0xmhassan)
 [![Email](https://img.shields.io/badge/Email-Contact-10B981?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hassanniazi93@gmail.com)
@@ -14,15 +13,11 @@
 
 ---
 
-Hands-on engineering leader specializing in **AI-enhanced search & discovery**, **micro-frontend architectures**, and **cloud-native systems** at global scale. Currently engineering core platform experiences at **Upwork** for millions of users and co-founder of **[Quotrium](https://quotrium.com/)**.
+Hands-on engineering leader specializing in **AI-enhanced search & discovery**, **micro-frontend architectures**, and **cloud-native systems** at global scale. Currently engineering core platform experiences at **Upwork** for millions of users.
 
 ---
 
 ### Selected Impact
-
-**Co-Founder — [Quotrium](https://quotrium.com/)**
-- Co-founded and architected an AI-powered procurement and bid-leveling platform built with **Nuxt & TypeScript** for property management and commercial trades.
-- Engineered AI-assisted line-item scope-of-work drafting, frictionless mobile quoting (no app or contractor account required), and automated **75/25 compliance-vs-cost** bid scoring with exclusion flagging.
 
 **Senior Software Engineer — Upwork** *(2022 – Present)*
 - Led **AI-enhanced search and discovery** features improving matching for millions of users across the core platform.
@@ -49,7 +44,10 @@ Hands-on engineering leader specializing in **AI-enhanced search & discovery**, 
 
 ---
 
-### Open Source & Credentials
+### Side Projects & Open Source
 
-- **[MacScannerX](https://github.com/HassanNiazi/MacScannerX)** ![Swift](https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white) — Free, open-source VueScan alternative for macOS supporting USB, AirScan/eSCL, and Image Capture scanners.
-- **Certifications & Research:** Anthropic *Claude Code in Action* · Google Cloud & Kubernetes Specializations · IEEE Publication (*PGSRET 2015*).
+- **[Quotrium](https://quotrium.com/)** ![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) — AI-assisted scope-of-work drafting and line-by-line contractor quote leveling tool with mobile quoting and automated compliance/cost scoring.
+- **[MacScannerX](https://github.com/HassanNiazi/MacScannerX)** ![SwiftUI](https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white) — Free, open-source VueScan alternative for macOS supporting USB, AirScan/eSCL, and Image Capture scanners.
+
+### Credentials
+- Anthropic *Claude Code in Action* · Google Cloud & Kubernetes Specializations · IEEE Publication (*PGSRET 2015*).
